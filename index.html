@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:url" content="https://retiros.joaopaliteiro.com/">
+<meta property="og:image" content="https://retiros.joaopaliteiro.com/capa-v1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>Retiro do Solstício de Dezembro · Descansar na Presença Divina</title>
+<meta name="description" content="Retiro do Solstício de Dezembro com João Carlos Paliteiro · BEYOND. Uma tarde inteira para descansar na Presença: sábado, 19 de dezembro, 14h30–20h30, online pelo Zoom.">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Retiro do Solstício de Dezembro · Descansar na Presença">
+<meta property="og:description" content="Uma tarde inteira para parar, voltar ao centro e deixar a Luz regressar. Sáb 19 dez · 14h30–20h30 · Zoom.">
+<meta name="theme-color" content="#1C2452">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@500;600&family=Jost:wght@400;500;600&display=swap">
+<style>
+/* Retiro do Solstício de Dezembro · landing v1 (rascunho, 24 nov 2026)
+   Esqueleto e tipografia da família BEYOND (Divine Spaces™ / NÓS SOMOS): Cormorant Garamond + Cinzel + Jost.
+   Cor própria: a noite mais longa do ano e a primeira Luz que regressa — índigo da noite de dezembro, dourado de aurora, brasa suave. */
+:root{
+  --cream:#F4F3F7; --cream-deep:#E7E6F0; --card:#FFFFFF;
+  --ink:#1D2033; --ink-soft:#545970;
+  --indigo:#1C2452; --indigo-soft:#34407A;
+  --gold:#C9A063; --gold-deep:#8a6a2f; --accent:#B9774A;
+  --line:#DEDDEA; --night:#1C2452; --night-ink:#F2F0FA; --night-soft:#C9CBE3;
+  --glow1:rgba(80,92,170,.16); --glow2:rgba(217,142,90,.12);
+  --h1grad:linear-gradient(100deg,#1C2452 10%,#34407A 45%,#8a6a2f 80%,#B9774A 98%);
+  --tgrad:linear-gradient(180deg,#34407A,#C9A063,#B9774A);
+  --btngrad:linear-gradient(100deg,#34407A,#1C2452); --btnshadow:rgba(28,36,82,.28);
+  --shadow:0 16px 40px rgba(28,36,82,.10);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --caps:"Cinzel",Georgia,serif;
+  --sans:"Jost","Segoe UI",system-ui,sans-serif;
+  --rays-o:220px 300px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.65;background-color:var(--cream);
+  background-image:
+    radial-gradient(ellipse 900px 520px at 10% -8%, var(--glow1), transparent 60%),
+    radial-gradient(ellipse 800px 600px at 100% 14%, rgba(201,160,99,.13), transparent 55%),
+    radial-gradient(ellipse 1000px 700px at 50% 115%, var(--glow2), transparent 60%),
+    linear-gradient(180deg,var(--cream),#FDFCFB 30%,var(--cream) 70%,var(--cream-deep));}
+.wrap{max-width:900px;margin:0 auto;padding-left:max(22px, env(safe-area-inset-left, 0px));padding-right:max(22px, env(safe-area-inset-right, 0px));padding-block:28px 40px}
+a{color:var(--indigo)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.eyebrow{font-family:var(--caps);font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);display:flex;align-items:center;justify-content:center;gap:10px;text-align:center}
+.eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.eyebrow::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.draft{background:#fff8e6;border:1px dashed var(--gold);color:var(--gold-deep);font-size:15px;text-align:center;border-radius:12px;padding:8px 14px;margin-bottom:18px}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:10px;align-items:center;margin-top:8px}
+.hero>div{min-width:0}
+.logo{width:200px;height:auto;display:block;margin:0 0 30px}
+.badge{display:inline-block;font-family:var(--caps);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--indigo);border:1px solid var(--line);border-radius:999px;padding:8px 18px;background:rgba(255,255,255,.75)}
+.kicker{font-family:var(--serif);font-size:clamp(1.1rem,2.6vw,1.35rem);letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);margin:22px 0 -2px}
+h1{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(2.6rem,7vw,4.2rem);line-height:1.04;margin:6px 0 0;
+  background:var(--h1grad);-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance}
+.subtitle{font-family:var(--serif);font-weight:600;font-size:clamp(1.4rem,3.8vw,1.8rem);line-height:1.25;color:var(--indigo);margin:12px 0 0;text-wrap:balance}
+.lema{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.12rem;line-height:1.5;color:var(--ink-soft);max-width:30rem;margin:14px 0 0;border-left:2px solid var(--gold);padding-left:14px}
+.lema span{display:block;font-style:normal;font-family:var(--sans);font-size:.8rem;letter-spacing:.06em;color:var(--gold-deep);margin-top:4px}
+.when{display:grid;gap:4px;margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 22px;box-shadow:var(--shadow);max-width:430px}
+.when b{font-family:var(--serif);font-size:1.45rem;font-weight:600;color:var(--indigo);line-height:1.25}
+.when small{font-size:16px;color:var(--ink-soft)}
+.hero-btn{margin-top:24px}
+.scene{width:100%;max-width:440px;height:auto;justify-self:center;display:block}
+@media (prefers-reduced-motion:no-preference){
+  .scene .ring{animation:breathe 8s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+  .scene .ring.d2{animation-delay:-2.6s}.scene .ring.d3{animation-delay:-5.2s}
+  .scene .tw{animation:tw 5s ease-in-out infinite}.scene .tw.b{animation-delay:-2s}.scene .tw.c{animation-delay:-3.4s}
+  .scene .rays{animation:spin 120s linear infinite;transform-origin:var(--rays-o,260px 330px)}
+}
+@keyframes breathe{0%,100%{opacity:.35;transform:scale(.97)}50%{opacity:.85;transform:scale(1.03)}}
+@keyframes tw{50%{opacity:.25}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:700px){.hero{grid-template-columns:1fr}.scene{max-width:300px;margin-top:6px}}
+
+section{margin-top:64px}
+.section-head{text-align:center;margin-bottom:26px}
+.section-head .eyebrow{margin-bottom:10px}
+h2{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.7rem,4.4vw,2.3rem);line-height:1.2;text-align:center;margin:0;color:var(--indigo);text-wrap:balance}
+h3{text-wrap:balance}
+.note{text-align:center;font-size:16px;color:var(--gold-deep);margin:8px auto 0;max-width:60ch}
+.lead{max-width:640px;margin:0 auto 14px;text-align:center;color:var(--ink-soft)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px clamp(20px,4vw,40px);box-shadow:var(--shadow)}
+.card p{margin:0 0 14px;color:var(--ink-soft)}
+.card p:last-child{margin-bottom:0}
+.card strong{color:var(--indigo);font-weight:600}
+.verse{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.35;color:var(--indigo)!important;text-align:center}
+
+.channel{text-align:center;max-width:720px;margin:0 auto}
+.channel p{font-family:var(--serif);font-size:clamp(1.15rem,2.2vw,1.35rem);line-height:1.55;color:var(--indigo);margin:0}
+.channel em{color:var(--accent)}
+.channel cite{display:block;font-style:normal;font-family:var(--caps);font-size:13.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);margin-top:16px}
+
+.teaching{max-width:660px;margin:26px auto 0;border-left:3px solid;border-image:var(--tgrad) 1;padding:6px 0 6px 24px}
+.teaching p{font-family:var(--serif);font-size:1.4rem;line-height:1.42;margin:0 0 10px;color:var(--indigo)}
+.teaching cite{display:block;font-style:normal;font-size:15px;color:var(--ink-soft)}
+
+.isnot{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.isnot>div{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;box-shadow:var(--shadow)}
+.isnot h3{font-family:var(--caps);font-size:14.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--indigo);margin:0 0 10px}
+.isnot ul{margin:0;padding-left:0;list-style:none;color:var(--ink-soft);font-size:16.5px}
+.isnot li{margin-bottom:9px;padding-left:24px;position:relative}
+.isnot .yes li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:12px;top:5px}
+.isnot .no{background:rgba(255,255,255,.6);box-shadow:none}
+.isnot .no li::before{content:"—";position:absolute;left:0;color:var(--ink-soft)}
+@media (max-width:640px){.isnot{grid-template-columns:1fr}}
+
+.who{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;max-width:760px;margin:0 auto;padding:0}
+.who li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-family:var(--serif);font-style:italic;font-size:1.2rem;line-height:1.4;color:var(--indigo)}
+@media (max-width:640px){.who{grid-template-columns:1fr}}
+
+.flow{display:grid;gap:14px;counter-reset:f}
+.step{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow)}
+.step>div{min-width:0}
+.step .n{font-family:var(--serif);font-style:italic;font-size:2.3rem;line-height:1;color:var(--accent);text-align:center}
+.step h3{font-family:var(--caps);font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--indigo);margin:2px 0 6px}
+.step p{margin:0;font-size:16.5px;color:var(--ink-soft)}
+.step q{font-family:var(--serif);font-style:italic;font-size:1.12rem;color:var(--indigo);quotes:"«" "»"}
+
+.mentors{text-align:center;color:var(--ink-soft);max-width:680px;margin:0 auto;line-height:1.9}
+.mentors b{color:var(--indigo);font-weight:500}
+
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;max-width:720px;margin:0 auto;padding:0}
+@media (max-width:640px){.benefits{grid-template-columns:1fr}}
+.benefits li{list-style:none;color:var(--ink-soft);font-size:16.5px;padding-left:22px;position:relative}
+.benefits li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:12px;top:5px}
+
+.bonus-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.bonus-list li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:17px;color:var(--ink-soft);box-shadow:var(--shadow)}
+.bonus-list li>span:last-child{min-width:0}
+.bonus-list .ic{font-family:var(--serif);font-style:italic;color:var(--gold-deep);font-size:1.25rem;line-height:1.2;flex-shrink:0}
+.bonus-list b{color:var(--indigo);font-weight:600}
+
+.night{background:var(--night);color:var(--night-ink);border-radius:22px;padding:34px clamp(20px,4vw,42px);box-shadow:var(--shadow)}
+.night .eyebrow{color:#ecd9ae}
+.night h2{color:var(--night-ink)}
+.night p{color:var(--night-soft)}
+.night .verse{color:#f3e3bf!important}
+.night .teaching{border-image:linear-gradient(180deg,#ecd9ae,#c9a063) 1}
+.night .teaching p{color:var(--night-ink)}
+.night .teaching cite{color:var(--night-soft)}
+.combo-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:22px 0 6px}
+.combo-grid>div{min-width:0;background:rgba(255,255,255,.07);border:1px solid rgba(236,217,174,.35);border-radius:16px;padding:18px 20px}
+.combo-grid .plus{background:none;border:0;padding:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:2.2rem;color:#ecd9ae}
+.combo-grid .k{font-family:var(--caps);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#ecd9ae}
+.combo-grid h3{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.45rem;color:var(--night-ink);margin:4px 0 4px;line-height:1.2}
+.combo-grid p{margin:0;font-size:16px}
+@media (max-width:640px){.combo-grid{grid-template-columns:1fr}.combo-grid .plus{font-size:1.8rem}}
+
+.pgroup{border:1px solid var(--line);border-radius:22px;padding:22px clamp(14px,3vw,24px) 26px;background:rgba(255,255,255,.55);margin-top:18px}
+.phead{text-align:center;margin-bottom:18px}
+.pbadge{display:inline-block;font-family:var(--caps);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#FFFDF7;background:var(--indigo);border-radius:999px;padding:5px 14px}
+.pbadge.gold{background:var(--gold-deep)}
+.ptitle{font-family:var(--caps);font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--indigo);text-align:center;margin:10px 0 2px}
+.pref{margin:0;font-size:15.5px;color:var(--ink-soft)}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.price-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 16px;text-align:center;box-shadow:var(--shadow)}
+.price-card.featured{border-color:var(--gold);background:#FFFDF7;transform:translateY(-4px)}
+.price-card.expired{display:none}
+.price-card.later{background:rgba(255,255,255,.6);box-shadow:none}
+.price-card.later .amount{color:var(--indigo-soft)}
+.price-card.later .buy-btn{display:none}
+.price-card .next{display:none;font-family:var(--caps);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);margin-top:12px}
+.price-card.later .next{display:block}
+.price-card .tag{font-family:var(--caps);font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--indigo-soft);margin-bottom:8px}
+.price-card .amount{font-family:var(--serif);font-style:italic;font-size:2.4rem;color:var(--indigo);line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.price-card .save{font-size:16px;color:var(--gold-deep);margin-top:4px;font-weight:600}
+.price-card .until{font-size:15.5px;color:var(--ink-soft);margin-top:8px}
+.buy-btn,.btn{display:inline-block;margin-top:16px;font-family:var(--sans);font-size:16px;font-weight:600;letter-spacing:.02em;color:#FFFDF7;background:var(--btngrad);padding:13px 26px;border-radius:999px;text-decoration:none;box-shadow:0 8px 22px var(--btnshadow)}
+.btn{font-size:17px;padding:16px 32px}
+.night .btn{background:linear-gradient(100deg,#d9b877,#b48a45);color:#221a10;box-shadow:none}
+
+.friends{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px clamp(18px,4vw,30px);margin-top:18px;box-shadow:var(--shadow)}
+.friends>div{min-width:0}
+.friends svg{width:80px;height:80px}
+.friends h3{font-family:var(--serif);font-style:italic;font-size:1.55rem;font-weight:500;color:var(--indigo);margin:0 0 6px}
+.friends p{margin:0 0 6px;color:var(--ink-soft);font-size:16.5px}
+.friends b{color:var(--indigo)}
+@media (max-width:520px){.friends{grid-template-columns:1fr;text-align:center}.friends svg{margin:0 auto}}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2>*{min-width:0}
+@media (max-width:640px){.grid2{grid-template-columns:1fr}}
+.fine-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:var(--shadow)}
+.fine-card h4{font-family:var(--caps);font-size:14.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 8px}
+.fine-card p{margin:0 0 10px;font-size:16px;color:var(--ink-soft)}
+
+details{border-top:1px solid var(--line);padding-block:16px}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-family:var(--serif);font-size:1.35rem;color:var(--indigo);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--gold-deep)}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--ink-soft)}
+
+.cta{text-align:center;background:var(--cream-deep);border:1px solid #E4C98A;border-radius:22px;padding:44px clamp(20px,5vw,52px);box-shadow:var(--shadow)}
+.cta .lead{margin-bottom:6px}
+footer{margin-top:60px;text-align:center;padding-top:30px;border-top:1px solid var(--line)}
+footer .sig{font-family:var(--serif);font-style:italic;font-size:1.45rem;color:var(--gold-deep)}
+footer .meta{margin:10px auto 0;font-size:15px;color:var(--ink-soft);max-width:620px}
+footer img{width:150px;height:auto;margin:22px auto 0;display:block}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scene *{animation:none!important}}
+
+</style>
+<script src="pixel.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <img class="logo" src="logo-horizontal.png" alt="BEYOND — Academia de Evolução Divina" width="560" height="145">
+      <span class="badge">Retiro online · 6 horas</span>
+      <h1>Retiro do Solstício<br>de Dezembro</h1>
+      <p class="subtitle">Descansar na Presença Divina</p>
+      <p class="lema">«O retiro é um espaço e momento de regeneração, de retemperar as forças… é ir ao centro, é ir ao Eu, é ir à Fonte.»<span>— João Carlos Paliteiro</span></p>
+      <div class="when">
+        <b>Sábado, 19 de dezembro</b>
+        <small>14h30 – 20h30 (Lisboa) · uma tarde inteira, online pelo Zoom</small>
+      </div>
+      <div class="hero-btn"><a class="btn" href="#precos">Quero descansar na Presença</a></div>
+    </div>
+    <!-- A noite mais longa: céu índigo com estrelas; no horizonte, o sol do solstício começa a regressar; o Campo respira em anéis -->
+    <svg class="scene" viewBox="0 0 440 460" role="img" aria-label="Céu de dezembro com estrelas e o sol do solstício a nascer no horizonte">
+      <defs>
+        <radialGradient id="sky" cx="50%" cy="75%" r="85%"><stop offset="0" stop-color="#3a3f7c"/><stop offset=".55" stop-color="#1f2759"/><stop offset="1" stop-color="#141a3d"/></radialGradient>
+        <radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff2d2"/><stop offset=".45" stop-color="#f1c98a"/><stop offset="1" stop-color="#d98e5a" stop-opacity="0"/></radialGradient>
+        <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f5e"/><stop offset="1" stop-color="#161b3e"/></linearGradient>
+        <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#383d72"/><stop offset="1" stop-color="#22285a"/></linearGradient>
+        <clipPath id="arch"><path d="M30 440 L30 190 A190 190 0 0 1 410 190 L410 440 Z"/></clipPath>
+      </defs>
+      <path d="M30 440 L30 190 A190 190 0 0 1 410 190 L410 440 Z" fill="#E7E6F0"/>
+      <g clip-path="url(#arch)">
+        <rect x="0" y="0" width="440" height="460" fill="url(#sky)"/>
+        <g class="rays" opacity=".22" stroke="#f3d9a6" stroke-width="1.2">
+          <line x1="220" y1="300" x2="220" y2="40"/><line x1="220" y1="300" x2="400" y2="120"/><line x1="220" y1="300" x2="40" y2="120"/>
+          <line x1="220" y1="300" x2="330" y2="60"/><line x1="220" y1="300" x2="110" y2="60"/><line x1="220" y1="300" x2="430" y2="220"/><line x1="220" y1="300" x2="10" y2="220"/>
+        </g>
+        <g fill="#fff">
+          <circle class="tw" cx="90" cy="120" r="1.6"/><circle class="tw b" cx="150" cy="80" r="1.2"/><circle class="tw c" cx="300" cy="95" r="1.5"/>
+          <circle class="tw" cx="350" cy="150" r="1.1"/><circle class="tw b" cx="70" cy="200" r="1"/><circle class="tw c" cx="250" cy="60" r="1.2"/>
+          <circle class="tw b" cx="380" cy="230" r="1"/><circle class="tw" cx="190" cy="130" r=".9"/><circle class="tw c" cx="120" cy="170" r=".9"/>
+        </g>
+        <circle class="ring" cx="220" cy="300" r="70" fill="none" stroke="#f3d9a6" stroke-opacity=".5"/>
+        <circle class="ring d2" cx="220" cy="300" r="110" fill="none" stroke="#f3d9a6" stroke-opacity=".35"/>
+        <circle class="ring d3" cx="220" cy="300" r="155" fill="none" stroke="#f3d9a6" stroke-opacity=".22"/>
+        <circle cx="220" cy="300" r="80" fill="url(#sun)"/>
+        <circle cx="220" cy="300" r="26" fill="#fff4dc"/>
+        <path d="M0 330 C80 300 140 318 220 322 C300 326 360 300 440 318 L440 460 L0 460 Z" fill="url(#hill2)"/>
+        <path d="M0 370 C90 345 170 372 240 362 C320 350 380 372 440 360 L440 460 L0 460 Z" fill="url(#hill)"/>
+        <path d="M0 330 C80 300 140 318 220 322 C300 326 360 300 440 318" fill="none" stroke="#f3d9a6" stroke-opacity=".5"/>
+      </g>
+      <path d="M30 440 L30 190 A190 190 0 0 1 410 190 L410 440" fill="none" stroke="#C9A063" stroke-width="2"/>
+    </svg>
+  </header>
+
+  <section id="convite">
+    <div class="card">
+      <p><strong>Imagina uma tarde inteira só para ti.</strong> Sem nada para resolver, sem ninguém a quem responder, sem metas para cumprir. Só tu, a Presença de Deus e um grupo de almas que, como tu, decidiram parar.</p>
+      <p>Dezembro é o mês em que tudo acelera: o trabalho a fechar, as compras, os encontros, o ano inteiro a pedir balanço. E é precisamente aqui, no Solstício, quando o Sol chega ao seu ponto de viragem e um ciclo inteiro se fecha, que o teu Ser te pede o contrário: pousar.</p>
+      <p>E se este ano chegasses ao Natal já descansad@, inteir@ e de volta a ti?</p>
+      <div class="teaching">
+        <p>«Retiro é para parar e criar um espaço onde nós permitimos que entrem questões que normalmente não temos tempo para pensar nelas, mas que estão lá sempre, e que são importantes, que nos constroem.»</p>
+        <cite>— Retiro do Equinócio de Setembro, 2026</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="fonte">
+    <div class="channel">
+      <div class="eyebrow" style="margin-bottom:16px">Ensinamento</div>
+      <p>«A Fonte é inteligente, e a Fonte conhece-nos, tem uma relação pessoal com cada um de nós, sabe exatamente o que cada um de nós está a precisar, nas doses certas, em cada instante. <em>O retiro é para isso.</em>»</p>
+      <cite>João Carlos Paliteiro · Retiro do Solstício de Dezembro, 2025</cite>
+    </div>
+  </section>
+
+  <section id="e-nao-e">
+    <div class="section-head">
+      <div class="eyebrow">Um retiro</div>
+      <h2>Não é um curso. É um regresso.</h2>
+    </div>
+    <div class="isnot">
+      <div class="yes">
+        <h3>O que é</h3>
+        <ul>
+          <li>Um tempo de regeneração, para voltares ao teu centro e à Fonte</li>
+          <li>Ensinamentos canalizados pelos Mestres, para entenderes, e não só para sentires</li>
+          <li>Meditações, silêncios e Cura em grupo</li>
+          <li>Um espaço seguro para explorares a tua própria Divindade</li>
+          <li>Uma escolha e um ato de autocuidado</li>
+        </ul>
+      </div>
+      <div class="no">
+        <h3>O que não é</h3>
+        <ul>
+          <li>Um curso, em que se aprende uma técnica ou se é avaliado</li>
+          <li>Um workshop de trabalho intensivo</li>
+          <li>Seis horas de silêncio absoluto</li>
+          <li>Mais uma coisa para fazeres bem</li>
+        </ul>
+      </div>
+    </div>
+    <div class="teaching">
+      <p>«O retiro é um evento muito especial, não é um curso… não é um workshop de trabalho intensivo. Um retiro também é trabalho, mas é um trabalho diferente.»</p>
+      <cite>— Retiro do Solstício de Dezembro, 2025</cite>
+    </div>
+  </section>
+
+  <section id="para-quem">
+    <div class="section-head">
+      <div class="eyebrow">Para ti, se…</div>
+      <h2>Talvez te reconheças aqui</h2>
+    </div>
+    <ul class="who">
+      <li>«Chego ao fim do ano cansad@, mesmo quando durmo.»</li>
+      <li>«Sinto que ando no extremo e preciso de voltar ao meu centro.»</li>
+      <li>«Medito há algum tempo, mas sinto que não chego lá dentro.»</li>
+      <li>«Quero fechar este ano em Paz, e não a correr.»</li>
+      <li>«Procuro clareza para o que vem e mais Deus no meu dia-a-dia.»</li>
+      <li>«Nunca fiz um retiro, ou já fiz muitos, e sinto o chamamento.»</li>
+    </ul>
+  </section>
+
+  <section id="tarde">
+    <div class="section-head">
+      <div class="eyebrow">Como se vive</div>
+      <h2>Uma tarde, seis movimentos</h2>
+      <p class="note">O retiro é totalmente canalizado: este é o fio da tarde, não um horário fechado.</p>
+    </div>
+    <div class="flow">
+      <div class="step"><div class="n">1</div><div><h3>Chegar</h3><p>Entramos com música, devagar. Cada um diz o seu nome, de onde vem e ao que vem. A tua intenção passa a fazer parte do Campo de todos.</p></div></div>
+      <div class="step"><div class="n">2</div><div><h3>Escutar</h3><p>Ensinamentos canalizados pelos Mestres da Luz Divina sobre o momento que estás a viver. São as conversas que raramente cabem num dia normal: <q>são as tais conversas que só nos retiros e nos workshops é que as conseguimos ter.</q></p></div></div>
+      <div class="step"><div class="n">3</div><div><h3>Receber</h3><p>Meditação e uma sessão de Divine Presence Healing™ em grupo. Os silêncios fazem parte da Cura: <q>estes silêncios que eu às vezes deixo é a poeira de luz a assentar nos vossos terrenos.</q></p></div></div>
+      <div class="step"><div class="n">4</div><div><h3>Pousar</h3><p>Uma pausa que continua a ser retiro. Não voltas à pressa: ficas contigo, com o que recebeste, como quem passeia num jardim em silêncio.</p></div></div>
+      <div class="step"><div class="n">5</div><div><h3>Perguntar</h3><p>Partilhas e um tempo aberto para fazeres as tuas perguntas aos Mestres e receberes orientação para a tua vida, com Divine Light Mentoring™ em grupo.</p></div></div>
+      <div class="step"><div class="n">6</div><div><h3>Bênção</h3><p>As Iniciações do Retiro e a Bênção final, para levares a Luz do Solstício para dentro do Natal e do novo ano.</p></div></div>
+    </div>
+  </section>
+
+  <section id="bálsamo">
+    <div class="night">
+      <div class="eyebrow" style="margin-bottom:12px">Não precisas de saber nada</div>
+      <h2>Deixa-te receber</h2>
+      <p style="text-align:center;max-width:620px;margin:14px auto 0">Não precisas de saber meditar, de ter feito outros cursos, nem de acreditar em nada em particular. Basta vires como estás e deixares-te receber.</p>
+      <div class="teaching">
+        <p>«…deixarem que as minhas palavras ecoem dentro da vossa mente multidimensional e entrem nas vossas células como um bálsamo. Deixem-me trabalhar por vós.»</p>
+        <cite>— Retiro do Solstício de Dezembro, 2025</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="frutos">
+    <div class="section-head">
+      <div class="eyebrow">Frutos</div>
+      <h2>O que pode mudar em ti</h2>
+      <p class="note">Cada pessoa tem o seu tempo. Não prometemos resultados: prometemos um trabalho verdadeiro, feito com a Presença.</p>
+    </div>
+    <ul class="benefits">
+      <li>Descanso do corpo e da mente</li>
+      <li>Purificação física, mental e emocional</li>
+      <li>Mais clareza sobre o teu caminho</li>
+      <li>Mais Paz no dia-a-dia, e não só durante o retiro</li>
+      <li>Um ciclo fechado com gratidão</li>
+      <li>Novas forças para o novo ano</li>
+    </ul>
+    <div class="teaching">
+      <p>«Sempre que nós iniciamos uma nova estação, fechamos ciclos e iniciamos novos, com novas energias.»</p>
+      <cite>— Retiro do Solstício de Dezembro, 2025</cite>
+    </div>
+  </section>
+
+  <section id="mentores">
+    <div class="section-head">
+      <div class="eyebrow">Chancela Espiritual</div>
+      <h2>Mentores da Luz Divina</h2>
+    </div>
+    <p class="mentors"><b>Mãe Maria</b> · <b>Mestre Sananda</b> · <b>Mestre Saint Germain</b> · <b>Sanat Kumara</b> · <b>Mestre Adama</b> · <b>Conselho Cármico</b> · <b>Maha Chohan</b> · <b>Mãe Terra Gaia</b></p>
+  </section>
+
+  <section id="bonus">
+    <div class="section-head">
+      <div class="eyebrow">Oferta</div>
+      <h2>Bónus Incluídos</h2>
+    </div>
+    <ul class="bonus-list">
+      <li><span class="ic">✦</span><span><b>Gravação completa do Retiro</b>, para reveres ou para viveres mais tarde, se não puderes estar ao vivo</span></li>
+      <li><span class="ic">✦</span><span><b>Áudio-meditação do Solstício</b>, guiado por João, tirado do próprio Retiro, para continuares a prática até ao Ano Novo</span></li>
+      <li><span class="ic">✦</span><span><b>Vale desconto de 50%</b> numa sessão individual de Divine Presence Healing™ ou Divine Light Mentoring™, válido 6 meses, não acumulável com outros descontos na mesma sessão</span></li>
+    </ul>
+  </section>
+
+  <section id="combo">
+    <div class="night">
+      <div class="eyebrow" style="margin-bottom:12px">Combo de Dezembro</div>
+      <h2>Fechar o ano na Luz</h2>
+      <p style="text-align:center;max-width:640px;margin:14px auto 0">Dois encontros, um só movimento. A 19 descansas na Presença. A 30 revês o ano com o Conselho Cármico e decides o novo, por ti, em Paz.</p>
+      <div class="combo-grid">
+        <div><div class="k">Sáb 19 dez · 6h</div><h3>Retiro do Solstício de Dezembro</h3><p>Descansar, regenerar e deixar a Luz regressar.</p></div>
+        <div class="plus">+</div>
+        <div><div class="k">Qua 30 dez · 4h</div><h3>Serão com o Conselho Cármico</h3><p>O ano em revista e o novo ano decidido a partir da Presença.</p></div>
+      </div>
+      <div class="teaching">
+        <p>«…a última reunião do Conselho Cármico… a última do ano, para fazer o balanço… o ano em revista: o que é que eu fiz bem, o que é que eu fiz mal… aquilo que eu quero repetir.»</p>
+        <cite>— Retiro do Solstício de Dezembro, 2025</cite>
+      </div>
+      <p style="text-align:center;margin:18px 0 0"><a class="btn" href="#precos">Quero os dois encontros</a></p>
+    </div>
+  </section>
+
+  <section id="precos">
+    <div class="section-head">
+      <div class="eyebrow">Investimento</div>
+      <h2>Preços</h2>
+      <p class="note">Quanto mais cedo, menor o valor. Cada valor desaparece sozinho quando termina o seu prazo.</p>
+    </div>
+    <div class="pgroup">
+      <div class="phead"><span class="pbadge">Retiro</span><p class="ptitle">Retiro do Solstício de Dezembro</p><p class="pref">6 horas · valor normal 150€</p></div>
+      <div class="pricing" data-grid="retiro" data-item="Retiro do Solstício de Dezembro (sáb 19 dez)">
+        <div class="price-card" data-deadline="2026-12-15T23:59:59+00:00" data-price="120€" data-name="Early Bird" data-from="até 15 de dezembro">
+          <div class="tag">Early Bird</div><div class="amount">120€</div><div class="save">-20% · poupas 30€</div>
+          <div class="until">até terça-feira · 15 de dezembro</div>
+          <a class="buy-btn" href="#como-pagar">Garantir o meu lugar</a><div class="next">Próximo valor</div>
+        </div>
+        <div class="price-card" data-deadline="2026-12-18T23:59:59+00:00" data-price="150€" data-name="Preço normal" data-from="a partir de 16 de dezembro">
+          <div class="tag">Preço Normal</div><div class="amount">150€</div><div class="save">&nbsp;</div>
+          <div class="until">inscrições até sexta, 18 de dezembro</div>
+          <a class="buy-btn" href="#como-pagar">Garantir o meu lugar</a><div class="next">Próximo valor</div>
+        </div>
+      </div>
+    </div>
+    <div class="pgroup">
+      <div class="phead"><span class="pbadge gold">Combo</span><p class="ptitle">Retiro + Serão com o Conselho Cármico</p><p class="pref">10 horas · em separado 250€</p></div>
+      <div class="pricing" data-grid="combo" data-item="Combo de Dezembro: Retiro (19 dez) + Serão com o Conselho Cármico (30 dez)">
+        <div class="price-card" data-deadline="2026-12-15T23:59:59+00:00" data-price="175€" data-name="Early Bird" data-from="até 15 de dezembro">
+          <div class="tag">Early Bird</div><div class="amount">175€</div><div class="save">poupas 75€</div>
+          <div class="until">até terça-feira · 15 de dezembro</div>
+          <a class="buy-btn" href="#como-pagar">Quero os dois</a><div class="next">Próximo valor</div>
+        </div>
+        <div class="price-card" data-deadline="2026-12-18T23:59:59+00:00" data-price="220€" data-name="Preço normal" data-from="a partir de 16 de dezembro">
+          <div class="tag">Preço Normal</div><div class="amount">220€</div><div class="save">poupas 30€</div>
+          <div class="until">até sexta, 18 de dezembro</div>
+          <a class="buy-btn" href="#como-pagar">Quero os dois</a><div class="next">Próximo valor</div>
+        </div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:16px">As inscrições fecham na sexta, 18 de dezembro, às 23h59, antes do retiro.</p>
+    <p class="closed-msg note" hidden>As inscrições para este retiro estão encerradas.</p>
+
+    <div class="friends">
+      <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="42" fill="#fff" stroke="#c9a063"/><circle cx="32" cy="40" r="8" fill="#f1c98a"/><circle cx="58" cy="40" r="8" fill="#c9cbe3"/><path d="M18 66c3-10 10-14 14-14s11 4 14 14M44 66c3-10 10-14 14-14s11 4 14 14" fill="none" stroke="#34407A" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <div>
+        <h3>Vem com amig@s</h3>
+        <p>Trazes <b>1 amig@</b>: pagas apenas metade da tua entrada.</p>
+        <p>Trazes <b>2 amig@s</b>: a tua entrada é gratuita.</p>
+        <p style="font-size:15px">Válido nos bilhetes avulsos (não nos combos), para amig@s que vêm pela primeira vez.</p>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:24px" id="como-pagar">
+      <div class="fine-card">
+        <h4>Como pagar</h4>
+        <p>Podes pagar por MB WAY ou transferência bancária. Ao tocares no botão, abre-se uma conversa comigo e envio-te os dados em privado.</p>
+        <a class="link" data-other href="#como-pagar">Pedir os dados de pagamento</a>
+      </div>
+      <div class="fine-card">
+        <h4>Depois da inscrição</h4>
+        <p>Recebes por email a ligação Zoom e algumas sugestões para preparares a tua tarde de retiro.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="quem">
+    <div class="section-head">
+      <div class="eyebrow">Quem conduz</div>
+      <h2>João Carlos Paliteiro</h2>
+    </div>
+    <div class="card">
+      <p>Ex-engenheiro e investigador científico, deixei a carreira académica para servir a Luz. Há mais de 22 anos que acompanho pessoas no seu Caminho, com mais de 16.000 atendimentos individuais, e criei mais de 50 cursos e retiros de evolução espiritual.</p>
+      <p>Sou criador do Divine Presence Healing™ e do Divine Light Mentoring™ e abri a BEYOND, a Casa onde hoje sirvo. Trabalho como Canal dos Mestres Ascensionados e da Hierarquia da Luz Divina, com uma linguagem simples e estruturada.</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="section-head">
+      <div class="eyebrow">Dúvidas</div>
+      <h2>Perguntas Frequentes</h2>
+    </div>
+    <details><summary>E se não puder estar ao vivo?</summary><p>Recebes a gravação completa do Retiro, para o viveres quando puderes.</p></details>
+    <details><summary>Preciso de experiência ou de ter feito outros cursos?</summary><p>Não. O retiro é aberto a todos: a quem nunca fez nada comigo e a quem já caminha comigo há anos.</p></details>
+    <details><summary>Vamos estar em silêncio as seis horas?</summary><p>Não. Há silêncios, meditações e Cura, mas também ensinamentos, partilhas e tempo para perguntas. O silêncio serve o entendimento, não o substitui.</p></details>
+    <details><summary>É o mesmo que a Live do Solstício?</summary><p>Não. A Live em Presença do Solstício, a 21 de dezembro, é gratuita e aberta a todos. O Retiro é uma tarde inteira, mais íntima e profunda, com Cura e Iniciações.</p></details>
+    <details><summary>Posso vir com amigos?</summary><p>Sim, e com vantagem: trazes 1 amig@ e pagas metade; trazes 2 e a tua entrada é gratuita. Vale nos bilhetes avulsos, para amig@s que vêm pela primeira vez.</p></details>
+    <details><summary>Até quando me posso inscrever?</summary><p>Até sexta, 18 de dezembro, às 23h59.</p></details>
+    <details><summary>Isto substitui tratamento médico ou psicológico?</summary><p>Não. É um trabalho espiritual, complementar. Não interrompas nenhum tratamento nem acompanhamento.</p></details>
+  </section>
+
+  <section id="cta">
+    <div class="cta">
+      <div class="eyebrow" style="margin-bottom:10px">O próximo passo</div>
+      <h2>Se sentes este chamamento, escuta-o.</h2>
+      <p class="lead" style="margin-top:12px">«Possam cada vez mais sentir a Presença de Deus a crescer, a expandir-se e a desabrochar em vós.»</p>
+      <a class="btn" href="#precos">Quero descansar na Presença</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="sig">Paz e Bênçãos, João Carlos</div>
+    <p class="meta">BEYOND · com João Carlos Paliteiro · Instagram @joao_carlos_paliteiro</p>
+    <p class="meta">Trabalho espiritual de natureza complementar. Não substitui diagnóstico nem tratamento médico ou psicológico, nem garante resultados específicos.</p>
+    <p class="meta">© BEYOND · Todos os direitos reservados. Divine Presence Healing™ e Divine Light Mentoring™. As práticas e iniciações do retiro são exclusivas dos inscritos.</p>
+    <img src="logo-horizontal.png" alt="BEYOND">
+  </footer>
+</div>
+<script>
+{
+/* Pagamento por MB WAY ou transferência, em privado. A ligação fica por definir com o João:
+   o número não pode ir para a página sem o "sim" dele (a exceção wa.me só existe para NÓS SOMOS e Terapias).
+   Quando ele decidir, basta preencher WHATS (ex.: "351…") e os botões passam a abrir a conversa com a mensagem pronta. */
+const WHATS = "351933416434"; /* autorizado pelo João a 24 nov 2026 */
+const wa = t => WHATS ? "https://wa.me/" + WHATS + "?text=" + encodeURIComponent(t) : "#como-pagar";
+const ext = (a,h) => { if(!a) return; a.href=h; if (WHATS){ a.target="_blank"; a.rel="noopener"; } };
+const now = new Date(); let any = false, firstPrice = "", firstItem = "";
+document.querySelectorAll("[data-grid]").forEach(grid=>{
+  let first = null;
+  grid.querySelectorAll(".price-card").forEach(card=>{
+    if (now > new Date(card.dataset.deadline)) { card.classList.add("expired"); return; }
+    if (!first) { first = card; card.classList.add("featured"); }
+    else { card.classList.add("later"); if (card.dataset.from) card.querySelector(".until").textContent = card.dataset.from; }
+    ext(card.querySelector(".buy-btn"), wa("Olá João! Quero o meu lugar: " + grid.dataset.item + ", a " + card.dataset.price + " (" + card.dataset.name + "). Podes enviar-me os dados para pagar?"));
+  });
+  if (first) { any = true; if (!firstPrice){ firstPrice = first.dataset.price; firstItem = grid.dataset.item; } }
+  else grid.closest(".pgroup").hidden = true;
+});
+const closed = document.querySelector(".closed-msg");
+if (!any && closed) closed.hidden = false;
+ext(document.querySelector("[data-other]"), wa("Olá João! Quero inscrever-me: " + firstItem + (firstPrice ? " (" + firstPrice + ")" : "") + ". Podes enviar-me os dados para pagar?"));
+}
+
+</script>
+</body>
+</html>
