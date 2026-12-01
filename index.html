@@ -422,12 +422,12 @@ footer img{width:150px;height:auto;margin:22px auto 0;display:block}
     <div class="pgroup">
       <div class="phead"><span class="pbadge">Retiro</span><p class="ptitle">Retiro do Solstício de Dezembro</p><p class="pref">6 horas · valor normal 150€</p></div>
       <div class="pricing" data-grid="retiro" data-item="Retiro do Solstício de Dezembro (sáb 19 dez)">
-        <div class="price-card" data-deadline="2026-12-15T23:59:59+00:00" data-price="120€" data-name="Early Bird" data-from="até 15 de dezembro">
+        <div class="price-card" data-deadline="2026-12-15T23:59:59+00:00" data-stripe="https://buy.stripe.com/6oUfZgbd2dOcdvk8Xy4Ja0t" data-price="120€" data-name="Early Bird" data-from="até 15 de dezembro">
           <div class="tag">Early Bird</div><div class="amount">120€</div><div class="save">-20% · poupas 30€</div>
           <div class="until">até terça-feira · 15 de dezembro</div>
           <a class="buy-btn" href="#como-pagar">Garantir o meu lugar</a><div class="next">Próximo valor</div>
         </div>
-        <div class="price-card" data-deadline="2026-12-18T23:59:59+00:00" data-price="150€" data-name="Preço normal" data-from="a partir de 16 de dezembro">
+        <div class="price-card" data-deadline="2026-12-18T23:59:59+00:00" data-stripe="https://buy.stripe.com/00wcN480Q7pO2QG0r24Ja0u" data-price="150€" data-name="Preço normal" data-from="a partir de 16 de dezembro">
           <div class="tag">Preço Normal</div><div class="amount">150€</div><div class="save">&nbsp;</div>
           <div class="until">inscrições até sexta, 18 de dezembro</div>
           <a class="buy-btn" href="#como-pagar">Garantir o meu lugar</a><div class="next">Próximo valor</div>
@@ -437,12 +437,12 @@ footer img{width:150px;height:auto;margin:22px auto 0;display:block}
     <div class="pgroup">
       <div class="phead"><span class="pbadge gold">Combo</span><p class="ptitle">Retiro + Serão com o Conselho Cármico</p><p class="pref">10 horas · em separado 250€</p></div>
       <div class="pricing" data-grid="combo" data-item="Combo de Dezembro: Retiro (19 dez) + Serão com o Conselho Cármico (30 dez)">
-        <div class="price-card" data-deadline="2026-12-15T23:59:59+00:00" data-price="175€" data-name="Early Bird" data-from="até 15 de dezembro">
+        <div class="price-card" data-deadline="2026-12-15T23:59:59+00:00" data-stripe="https://buy.stripe.com/9B68wOgxm11q4YO5Lm4Ja0x" data-price="175€" data-name="Early Bird" data-from="até 15 de dezembro">
           <div class="tag">Early Bird</div><div class="amount">175€</div><div class="save">poupas 75€</div>
           <div class="until">até terça-feira · 15 de dezembro</div>
           <a class="buy-btn" href="#como-pagar">Quero os dois</a><div class="next">Próximo valor</div>
         </div>
-        <div class="price-card" data-deadline="2026-12-18T23:59:59+00:00" data-price="220€" data-name="Preço normal" data-from="a partir de 16 de dezembro">
+        <div class="price-card" data-deadline="2026-12-18T23:59:59+00:00" data-stripe="https://buy.stripe.com/cNi5kCepe9xW0Iy5Lm4Ja0y" data-price="220€" data-name="Preço normal" data-from="a partir de 16 de dezembro">
           <div class="tag">Preço Normal</div><div class="amount">220€</div><div class="save">poupas 30€</div>
           <div class="until">até sexta, 18 de dezembro</div>
           <a class="buy-btn" href="#como-pagar">Quero os dois</a><div class="next">Próximo valor</div>
@@ -465,8 +465,9 @@ footer img{width:150px;height:auto;margin:22px auto 0;display:block}
     <div class="grid2" style="margin-top:24px" id="como-pagar">
       <div class="fine-card">
         <h4>Como pagar</h4>
-        <p>Podes pagar por MB WAY ou transferência bancária. Ao tocares no botão, abre-se uma conversa comigo e envio-te os dados em privado.</p>
-        <a class="link" data-other href="#como-pagar">Pedir os dados de pagamento</a>
+        <p>Pagas aqui mesmo, com toda a segurança (Stripe): cartão, MB WAY, Multibanco, Apple Pay ou Google Pay. Logo a seguir, escreves o teu nome e email e recebes no email o acesso e o grupo de WhatsApp.</p>
+        <p>Preferes pagar por transferência bancária? Fala comigo e envio-te os dados em privado.</p>
+        <a class="link" data-other href="#como-pagar">Falar comigo no WhatsApp</a>
       </div>
       <div class="fine-card">
         <h4>Depois da inscrição</h4>
@@ -532,7 +533,7 @@ document.querySelectorAll("[data-grid]").forEach(grid=>{
     if (now > new Date(card.dataset.deadline)) { card.classList.add("expired"); return; }
     if (!first) { first = card; card.classList.add("featured"); }
     else { card.classList.add("later"); if (card.dataset.from) card.querySelector(".until").textContent = card.dataset.from; }
-    ext(card.querySelector(".buy-btn"), wa("Olá João! Quero o meu lugar: " + grid.dataset.item + ", a " + card.dataset.price + " (" + card.dataset.name + "). Podes enviar-me os dados para pagar?"));
+    (card.dataset.stripe ? (a=>{ if(a){ a.href=card.dataset.stripe; a.removeAttribute("target"); } })(card.querySelector(".buy-btn")) : ext(card.querySelector(".buy-btn"), wa("Olá João! Quero o meu lugar: " + grid.dataset.item + ", a " + card.dataset.price + " (" + card.dataset.name + "). Podes enviar-me os dados para pagar?")));
   });
   if (first) { any = true; if (!firstPrice){ firstPrice = first.dataset.price; firstItem = grid.dataset.item; } }
   else grid.closest(".pgroup").hidden = true;
