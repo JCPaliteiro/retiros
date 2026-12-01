@@ -208,6 +208,8 @@ footer .meta{margin:10px auto 0;font-size:15px;color:var(--ink-soft);max-width:6
 footer img{width:150px;height:auto;margin:22px auto 0;display:block}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scene *{animation:none!important}}
 
+
+.so-ads{display:none}.via-anuncio .so-ads{display:block}.via-anuncio .so-org{display:none}
 </style>
 <script src="pixel.js" defer></script>
 </head>
@@ -465,9 +467,10 @@ footer img{width:150px;height:auto;margin:22px auto 0;display:block}
     <div class="grid2" style="margin-top:24px" id="como-pagar">
       <div class="fine-card">
         <h4>Como pagar</h4>
-        <p>Pagas aqui mesmo, com toda a segurança (Stripe): cartão, MB WAY, Multibanco, Apple Pay ou Google Pay. Logo a seguir, escreves o teu nome e email e recebes no email o acesso e o grupo de WhatsApp.</p>
-        <p>Preferes pagar por transferência bancária? Fala comigo e envio-te os dados em privado.</p>
-        <a class="link" data-other href="#como-pagar">Falar comigo no WhatsApp</a>
+        <div class="so-org"><p>Podes pagar por MB WAY ou transferência bancária. Ao tocares no botão, abre-se uma conversa comigo e envio-te os dados em privado.</p></div>
+        <div class="so-ads"><p>Pagas aqui mesmo, com toda a segurança (Stripe): cartão, MB WAY, Multibanco, Apple Pay ou Google Pay. Logo a seguir, escreves o teu nome e email e recebes no email o acesso e o grupo de WhatsApp.</p>
+        <p>Preferes pagar por transferência bancária? Fala comigo e envio-te os dados em privado.</p></div>
+        <a class="link" data-other href="#como-pagar">Pedir os dados de pagamento</a>
       </div>
       <div class="fine-card">
         <h4>Depois da inscrição</h4>
@@ -526,6 +529,9 @@ footer img{width:150px;height:auto;margin:22px auto 0;display:block}
 const WHATS = "351933416434"; /* autorizado pelo João a 24 nov 2026 */
 const wa = t => WHATS ? "https://wa.me/" + WHATS + "?text=" + encodeURIComponent(t) : "#como-pagar";
 const ext = (a,h) => { if(!a) return; a.href=h; if (WHATS){ a.target="_blank"; a.rel="noopener"; } };
+  const ADS = (function(){ var q = location.search, k = "jcp_via_anuncio"; var a = /[?&](utm_source=meta|fbclid=|via=anuncio)/.test(q); try { if (a) sessionStorage.setItem(k,"1"); else a = sessionStorage.getItem(k) === "1"; } catch(e){} return a; })();
+  if (ADS) { document.documentElement.classList.add("via-anuncio"); document.querySelectorAll('a[href*="joaopaliteiro.com/"]').forEach(function(a){ if (/\/\/(dezembro|vida|retiros|conselho)\.joaopaliteiro\.com\//.test(a.href) && a.href.indexOf("via=anuncio") < 0) a.href = a.href.replace(/\/(#|$)/, "/?via=anuncio$1"); }); }
+if (ADS) { const o = document.querySelector("[data-other]"); if (o) o.textContent = "Falar comigo no WhatsApp"; }
 const now = new Date(); let any = false, firstPrice = "", firstItem = "";
 document.querySelectorAll("[data-grid]").forEach(grid=>{
   let first = null;
@@ -533,7 +539,7 @@ document.querySelectorAll("[data-grid]").forEach(grid=>{
     if (now > new Date(card.dataset.deadline)) { card.classList.add("expired"); return; }
     if (!first) { first = card; card.classList.add("featured"); }
     else { card.classList.add("later"); if (card.dataset.from) card.querySelector(".until").textContent = card.dataset.from; }
-    (card.dataset.stripe ? (a=>{ if(a){ a.href=card.dataset.stripe; a.removeAttribute("target"); } })(card.querySelector(".buy-btn")) : ext(card.querySelector(".buy-btn"), wa("Olá João! Quero o meu lugar: " + grid.dataset.item + ", a " + card.dataset.price + " (" + card.dataset.name + "). Podes enviar-me os dados para pagar?")));
+    (ADS && card.dataset.stripe ? (a=>{ if(a){ a.href=card.dataset.stripe; a.removeAttribute("target"); } })(card.querySelector(".buy-btn")) : ext(card.querySelector(".buy-btn"), wa("Olá João! Quero o meu lugar: " + grid.dataset.item + ", a " + card.dataset.price + " (" + card.dataset.name + "). Podes enviar-me os dados para pagar?")));
   });
   if (first) { any = true; if (!firstPrice){ firstPrice = first.dataset.price; firstItem = grid.dataset.item; } }
   else grid.closest(".pgroup").hidden = true;
